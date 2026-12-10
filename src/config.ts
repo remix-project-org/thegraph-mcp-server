@@ -12,7 +12,7 @@ export function getConfig(): TheGraphConfig {
 
   return {
     apiToken,
-    baseUrl: 'https://token-api.thegraph.com',
+    baseUrl: 'https://api.pinax.network',
     defaultNetwork: process.env.DEFAULT_NETWORK || 'mainnet',
     subgraphApiKey: process.env.THEGRAPH_SUBGRAPH_API_KEY, // Optional system key for production subgraph queries
   };
